@@ -1,0 +1,5 @@
+{
+  "name": "RBFA Youth Scorer Tracker",
+  "description": "A specialized platform connecting to RBFA data for U14-U19 competitions, allowing referees to securely encode goal scorers and providing public statistics. Features role-based auth, simulated external data integration, and responsive mobile-first design.",
+  "requestFramePermissions": []
+}
